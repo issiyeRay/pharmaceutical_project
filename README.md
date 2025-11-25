@@ -18,3 +18,12 @@ The Features of the Project are as follows;
 -Clean and reproducible Python scripts
 -Easily adaptable to any pharmaceutical dataset
 
+**Future Improvements will be**
+-Adding a dashboard (Power Bi or Looker)
+-Integrate with hospital EMR or supply chain systems
+-Add advanced or complimentary ML model (XGBoost)
+-Where possible i can automate data ingestion with ETL pipelines
+
+**Raymond Issiye**  
+**Programming Language:** Python  
+GitHub: [@issiyeRay](https://github.com/issiyeRay)
